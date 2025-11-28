@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио — Студия дизайна интерьера</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .gallery { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); 
+            gap: 30px; 
+            margin-top: 50px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,.15);
+            transition: all .4s;
+        }
+        .gallery img:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 60px rgba(0,0,0,.25);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">DI</div>
+            <div class="logo-text">Дизайн Интерьера</div>
+        </a>
+        <nav>
+            <div class="menu-toggle">☰</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="portfolio.html">Портфолио</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li class="dropdown">
+                    <a href="about.html">О нас ▼</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html">Команда</a></li>
+                        <li><a href="#">Отзывы</a></li>
+                    </ul>
+                </li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <h1>Наши работы</h1>
+        <div class="decorative-line"></div>
+        <p style="text-align:center;font-size:1.3rem;color:#555;max-width:800px;margin:0 auto 60px;">
+            Более 250 реализованных проектов — от уютных квартир до премиальных пентхаусов
+        </p>
+
+        <div class="gallery">
+            <img src="images/interior1.jpg" alt="Проект 1">
+            <img src="images/interior2.jpg" alt="Проект 2">
+            <img src="images/interior3.jpg" alt="Проект 3">
+            <img src="images/interior4.jpg" alt="Проект 4">
+            <img src="images/interior5.jpg" alt="Проект 5">
+            <img src="images/interior6.jpg" alt="Проект 6">
+            <img src="images/interior7.jpg" alt="Проект 7">
+            <img src="images/interior8.jpg" alt="Проект 8">
+            <img src="images/interior9.jpg" alt="Проект 9">
+            <img src="images/interior10.jpg" alt="Проект 10">
+            <img src="images/interior11.jpg" alt="Проект 11">
+            <img src="images/interior12.jpg" alt="Проект 12">
+            <img src="images/interior13.jpg" alt="Проект 13">
+            <img src="images/interior14.jpg" alt="Проект 14">
+            <img src="images/interior15.jpg" alt="Проект 15">
+            <!-- Добавляй сколько угодно — всё подстроится автоматически -->
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-section">
+            <h3>Контакты</h3>
+            <p><i class="fas fa-phone"></i> +7 (999) 123-45-67</p>
+            <p><i class="fas fa-envelope"></i> info@design-interior.ru</p>
+            <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Малый Арбат, 15</p>
+        </div>
+        <div class="footer-section">
+            <h3>Время работы</h3>
+            <p>Пн–Пт: 9:00–20:00</p>
+            <p>Сб: 10:00–18:00</p>
+            <p>Вс: выходной</p>
+        </div>
+        <div class="footer-section">
+            <h3>Мы в соцсетях</h3>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+            </div>
+        </div>
+        <div class="footer-section">
+            <h3>Навигация</h3>
+            <p><a href="index.html">Главная</a></p>
+            <p><a href="portfolio.html">Портфолио</a></p>
+            <p><a href="services.html">Услуги</a></p>
+            <p><a href="about.html">О нас</a></p>
+            <p><a href="contacts.html">Контакты</a></p>
+        </div>
+    </div>
+    <div class="copyright">
+        © 2025 Студия дизайна интерьера. Все права защищены.
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
